@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <rect width="32" height="32" rx="8" fill="#0f172a"/>
+  <rect x="2" y="2" width="28" height="28" rx="7" stroke="#F59E0B" stroke-width="1.5" opacity="0.35"/>
+  <!-- roller frame -->
+  <path d="M10 9.5h9.5a2 2 0 0 1 2 2v1.2a2 2 0 0 1-2 2H10a1.5 1.5 0 0 1-1.5-1.5v-2.2A1.5 1.5 0 0 1 10 9.5z" fill="#F59E0B"/>
+  <rect x="11" y="10.2" width="8" height="3.2" rx="1" fill="#fbbf24"/>
+  <!-- handle -->
+  <path d="M8.5 14.5v3.2c0 1.1.7 2.1 1.7 2.5l4.3 1.6c.7.25 1.1.95.95 1.65L14.8 26" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- cyan accent tip -->
+  <circle cx="22.5" cy="12.2" r="2.2" fill="#3B82F6"/>
+</svg>
